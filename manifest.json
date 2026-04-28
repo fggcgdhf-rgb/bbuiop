@@ -1,0 +1,13 @@
+{
+    "display_name": "Phone & Lifestyle",
+    "name": "phone-lifestyle",
+    "version": "1.0.0",
+    "js": "index.js",
+    "css": "style.css",
+    "author": "Custom",
+    "description": "ระบบโทรศัพท์เสมือน IG LINE Music Bank Twitter TikTok สัตว์เลี้ยง บันทึก",
+    "homePage": "https://github.com/YOUR_USERNAME/phone-lifestyle",
+    "requires": [],
+    "optional": [],
+    "conflict": []
+}
